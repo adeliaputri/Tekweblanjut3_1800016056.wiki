@@ -90,11 +90,11 @@ Selanjutnya membuat file baru dengan nama mhs.php . file ini akan di panggil ata
 
 script diatas berfungsi untuk memanggil file yang dituju ketika file pertama di submit. file mhs.php yang akan dibuat akan menampilkan output dari penginputan file formmhs.php yang telah dibuat sebelumnya.
 
-berikut script file mhs.php
+Berikut script file **mhs.php**
 
 ![ss mhs](https://user-images.githubusercontent.com/62319506/84572660-d2802f00-adc5-11ea-81f2-2559154726d1.JPG)
 
-4. Berikut adalah daftar file yang telah dibuat untuk pemograman PHP Dan HTML kali ini 
+4. Berikut adalah daftar file yang telah dibuat untuk pemograman PHP Dan HTML.
 
 ![file yang sudah dibuat](https://user-images.githubusercontent.com/62319506/84572667-d90ea680-adc5-11ea-8703-a46b503aec16.JPG)
 
