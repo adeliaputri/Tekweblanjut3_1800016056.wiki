@@ -36,5 +36,26 @@ Hal pertama yang diperlukan adalah :
 2. Aplikasi XAMPP. XAMPP digunakan agar file yang berekstensi.php dapat dijalankan melalui webserver
 
 LATIHAN 1 
-1. 
+
+1. Buat Folder baru yang berada di dalam **C:\xampp\htdocs** . Misalkan Nama Foldernya yang dibuat adalah test. File **.PHP** ataupun **.HTML** yang telah dibuat dapat kita simpan kedalam folder (test) tersebut. 
+Gambar
+
+2. Buatlah Design tampilan yang akan dibuat menggunakan HTML dan PHP. contohnya jika kita akan membuat tampilan seperti gambar dibawah ini yang merupakan Tugas atau Latihan 1 pada matkul Teknologi Web Lanjut
+G A M B A R 
+
+3. Untuk memulainya, Buka Notepad++. Kemudian buatlah script PHP Dan HTML yang berada dalam satu file dan Simpan dengan ekstensi .php
+G A M B A R FILE YANG TELAH DIBUAT
+
+Berikut adalah script yang dapat digunakan untuk mendapatkan tampilan seperti tugas atau contoh gambar diatas
+G A M B A R LATIHAN 1
+
+4. Jika File telah berhasil dibuat dan simpan. Selanjutnya kita coba untuk melihat tampilan Program atau Web tang telah dibuat Melalui WEB SERVER dengan cara mengaktifkan terlebih dahulu apk XAMPP 
+G A M B A R XAMPP
+
+Kemudian Tuliskan alamat berikut **http://localhost/test(folder/hello.php** pada web server yang digunakan. Disini saya menggunakan GOOLE CHROME untuk mengakses Program yang telah dibuat
+G A M B A R tampilan latihan 1.php
+
+LATIHAN 2
+
+1.
 
