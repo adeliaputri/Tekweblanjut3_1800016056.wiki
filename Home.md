@@ -43,7 +43,7 @@ Gambar
 2. Buatlah Design tampilan yang akan dibuat menggunakan HTML dan PHP. contohnya jika kita akan membuat tampilan seperti gambar dibawah ini yang merupakan Tugas atau Latihan 1 pada matkul Teknologi Web Lanjut
 G A M B A R 
 
-3. Untuk memulainya, Buka Notepad++. Kemudian buatlah script PHP Dan HTML yang berada dalam satu file dan Simpan dengan ekstensi .php
+3. Untuk memulainya, Buka Notepad++. Kemudian buatlah script PHP Dan HTML yang berada dalam satu file dan Simpan dengan ekstensi .php. 
 G A M B A R FILE YANG TELAH DIBUAT
 
 Berikut adalah script yang dapat digunakan untuk mendapatkan tampilan seperti tugas atau contoh gambar diatas
@@ -52,10 +52,27 @@ G A M B A R LATIHAN 1
 4. Jika File telah berhasil dibuat dan simpan. Selanjutnya kita coba untuk melihat tampilan Program atau Web tang telah dibuat Melalui WEB SERVER dengan cara mengaktifkan terlebih dahulu apk XAMPP 
 G A M B A R XAMPP
 
-Kemudian Tuliskan alamat berikut **http://localhost/test(folder/hello.php** pada web server yang digunakan. Disini saya menggunakan GOOLE CHROME untuk mengakses Program yang telah dibuat
+Kemudian Tuliskan alamat berikut **http://localhost/test(folder)/latihan1(namafile).php** pada web server yang digunakan. Disini saya menggunakan GOOLE CHROME untuk mengakses Program yang telah dibuat
 G A M B A R tampilan latihan 1.php
 
 LATIHAN 2
 
-1.
+1. Untuk Latihan Ke-2 ini kita _tidak perlu membuat folder baru_ lagi didalam **C:\xampp\htdocs**. File yang telah dibuat dapat dimasukkan atau diletakkan dalam folder yang sama untuk file Latihan 1.
 
+2. Selanjutnya Buatlah Design tampilan yang akan dibuat menggunakan HTML dan PHP. contohnya jika kita akan membuat tampilan seperti gambar dibawah ini yang merupakan Tugas atau Latihan 2 pada matkul Teknologi Web Lanjut. Sebenarnya tampilan Latihan 1 dan Latihan 2 tidak jauh berbeda. 
+
+- Jika pada Latihan 1 kita hanya memiliki 1 file dan output yang dihasilkan masih berada pada satu halaman
+- Akan tetapi pada Tugas atau Latihan 2 kita membuat 2 file yang berbeda dimana untuk menginputkan data filenya di pisahkan dengan file outputnya, begitu juga dengan tampilan pada web servernya, halaman menginputkan data berbeda dengan halaman hasil atau output. 
+G A M B A R 
+
+3. Baiklah Langsung kita Coba saja membuatnya. Silahkan Tuliskan Script dibawah ini dan beri nama formmhs.php 
+G A M B A R S
+
+
+Selanjutnya membuat file baru dengan nama mhs.php . file ini akan di panggil atau di link dari file formmhs.php dengan menggunakan script 
+
+          action="mhs.php">
+
+script diatas berfungsi untuk memanggil file yang dituju ketika file pertama di submit. file mhs.php yang akan dibuat akan menampilkan output dari penginputan file formmhs.php yang telah dibuat sebelumnya.
+
+G A M B A R 
