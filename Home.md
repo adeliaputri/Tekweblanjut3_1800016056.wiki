@@ -115,3 +115,5 @@ Dan Metode GET yaitu :
 - Method Get : mengirimkan variabel ke server dengan menggabungkannya dengan url penanganan Input di PHP
 
 PHP dapat menangani variabel input melalui dua macam environment variabel yaitu $_GET dan $_POST.
+
+**Semoga Bermanfaat. Maaf Jika Banyak Kesalahan dalam Penulisan**
