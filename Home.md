@@ -35,7 +35,7 @@ Hal pertama yang diperlukan adalah :
 1. Memiliki Sofware atau editor untuk menulis scriptnya. Disini saya menggunakan app Notepad++.
 2. Aplikasi XAMPP. XAMPP digunakan agar file yang berekstensi.php dapat dijalankan melalui webserver
 
-LATIHAN 1 
+**LATIHAN 1** 
 
 1. Buat Folder baru yang berada di dalam **C:\xampp\htdocs** . Misalkan Nama Foldernya yang dibuat adalah test. File **.PHP** ataupun **.HTML** yang telah dibuat dapat kita simpan kedalam folder (test) tersebut. 
 
@@ -44,7 +44,7 @@ LATIHAN 1
 2. Buatlah Design tampilan yang akan dibuat menggunakan HTML dan PHP. contohnya jika kita akan membuat tampilan seperti gambar dibawah ini yang merupakan Tugas atau Latihan 1 pada matkul Teknologi Web Lanjut
 
 ![latihan](https://user-images.githubusercontent.com/62319506/84572658-ceeca800-adc5-11ea-86c2-02d4f8b93ea0.JPG)
-G A M B A R 
+
 
 3. Untuk memulainya, Buka Notepad++. Kemudian buatlah script PHP Dan HTML yang berada dalam satu file dan Simpan dengan ekstensi .php. 
 
@@ -55,7 +55,6 @@ Berikut adalah script yang dapat digunakan untuk mendapatkan tampilan seperti tu
 ![latihan 1 2](https://user-images.githubusercontent.com/62319506/84573142-dbbecb00-adc8-11ea-9667-8bb2ead34205.JPG)
 
 ![latihan 1 3](https://user-images.githubusercontent.com/62319506/84573140-da8d9e00-adc8-11ea-9f01-ead7fbf43d80.JPG)
-
 
 
 4. Jika File telah berhasil dibuat dan simpan. Selanjutnya kita coba untuk melihat tampilan Program atau Web tang telah dibuat Melalui WEB SERVER dengan cara mengaktifkan terlebih dahulu apk XAMPP 
@@ -76,9 +75,8 @@ Kemudian Tuliskan alamat berikut **http://localhost/test(folder)/latihan1(namafi
 
 - Jika pada Latihan 1 kita hanya memiliki 1 file dan output yang dihasilkan masih berada pada satu halaman
 - Akan tetapi pada Tugas atau Latihan 2 kita membuat 2 file yang berbeda dimana untuk menginputkan data filenya di pisahkan dengan file outputnya, begitu juga dengan tampilan pada web servernya, halaman menginputkan data berbeda dengan halaman hasil atau output. 
-G A M B A R 
 
-3. Baiklah Langsung kita Coba saja membuatnya. Silahkan Tuliskan Script dibawah ini dan beri nama formmhs.php 
+3. Baiklah Langsung kita Coba saja membuatnya. Silahkan Tuliskan Script dibawah ini dan beri nama **formmhs.php** 
 
 ![formmhs1](https://user-images.githubusercontent.com/62319506/84572664-d744e300-adc5-11ea-82f3-089eead7f09a.JPG)
 
@@ -88,7 +86,7 @@ G A M B A R
 
 Selanjutnya membuat file baru dengan nama mhs.php . file ini akan di panggil atau di link dari file formmhs.php dengan menggunakan script 
 
-          action="mhs.php">
+          method="post" action="mhs.php"
 
 script diatas berfungsi untuk memanggil file yang dituju ketika file pertama di submit. file mhs.php yang akan dibuat akan menampilkan output dari penginputan file formmhs.php yang telah dibuat sebelumnya.
 
@@ -109,5 +107,11 @@ Berikut adalah Tampilan dari Latihan 2 yang berhasil dibuat
 ![LATIHAN2 OUTPUT](https://user-images.githubusercontent.com/62319506/84572673-db710080-adc5-11ea-8257-79f5c8053bd0.JPG)
 
  
+NOTE :
+Dalam melakukan pemanggilan atau me-link webserver seperti pada latihan 2 yang terdiri dari beberapa file di mana terdapat file yang akan di tuju kita harus melakukannya dengan teliti, jangan sampai ada kesalahan dalam penulisan. 
+Disini kita menggunakan METODE POST Dimana artinya yaitu :  
+- Method Post : mengirimkan variabel ke server dalam bentuk environmentvariabel yang dikirim ke server (tidak muncul di url)
+Dan Metode GET yaitu : 
+- Method Get : mengirimkan variabel ke server dengan menggabungkannya dengan url penanganan Input di PHP
 
-
+PHP dapat menangani variabel input melalui dua macam environment variabel yaitu $_GET dan $_POST.
