@@ -50,8 +50,13 @@ G A M B A R
 
 Berikut adalah script yang dapat digunakan untuk mendapatkan tampilan seperti tugas atau contoh gambar diatas
 
+![latihan 1 1](https://user-images.githubusercontent.com/62319506/84573138-d8c3da80-adc8-11ea-9f94-2f30d1f210eb.JPG)
 
-G A M B A R LATIHAN 1
+![latihan 1 2](https://user-images.githubusercontent.com/62319506/84573142-dbbecb00-adc8-11ea-9667-8bb2ead34205.JPG)
+
+![latihan 1 3](https://user-images.githubusercontent.com/62319506/84573140-da8d9e00-adc8-11ea-9f01-ead7fbf43d80.JPG)
+
+
 
 4. Jika File telah berhasil dibuat dan simpan. Selanjutnya kita coba untuk melihat tampilan Program atau Web tang telah dibuat Melalui WEB SERVER dengan cara mengaktifkan terlebih dahulu apk XAMPP 
 
@@ -62,7 +67,8 @@ Kemudian Tuliskan alamat berikut **http://localhost/test(folder)/latihan1(namafi
 
 ![TAMPILAN LATIHAN](https://user-images.githubusercontent.com/62319506/84572653-c85e3080-adc5-11ea-8127-c9c0fced5c2e.JPG)
 
-LATIHAN 2
+
+**LATIHAN 2**
 
 1. Untuk Latihan Ke-2 ini kita _tidak perlu membuat folder baru_ lagi didalam **C:\xampp\htdocs**. File yang telah dibuat dapat dimasukkan atau diletakkan dalam folder yang sama untuk file Latihan 1.
 
@@ -73,8 +79,12 @@ LATIHAN 2
 G A M B A R 
 
 3. Baiklah Langsung kita Coba saja membuatnya. Silahkan Tuliskan Script dibawah ini dan beri nama formmhs.php 
-G A M B A R S
 
+![formmhs1](https://user-images.githubusercontent.com/62319506/84572664-d744e300-adc5-11ea-82f3-089eead7f09a.JPG)
+
+![formmhs2](https://user-images.githubusercontent.com/62319506/84572662-d57b1f80-adc5-11ea-84a1-a83839b44953.JPG)
+
+![formmhs3](https://user-images.githubusercontent.com/62319506/84572661-d449f280-adc5-11ea-812e-c8038b1b941a.JPG)
 
 Selanjutnya membuat file baru dengan nama mhs.php . file ini akan di panggil atau di link dari file formmhs.php dengan menggunakan script 
 
@@ -82,7 +92,18 @@ Selanjutnya membuat file baru dengan nama mhs.php . file ini akan di panggil ata
 
 script diatas berfungsi untuk memanggil file yang dituju ketika file pertama di submit. file mhs.php yang akan dibuat akan menampilkan output dari penginputan file formmhs.php yang telah dibuat sebelumnya.
 
-G A M B A R 
+berikut script file mhs.php
 
+![ss mhs](https://user-images.githubusercontent.com/62319506/84572660-d2802f00-adc5-11ea-81f2-2559154726d1.JPG)
+
+4. Berikut adalah daftar file yang telah dibuat untuk pemograman PHP Dan HTML kali ini 
+
+![file yang sudah dibuat](https://user-images.githubusercontent.com/62319506/84572667-d90ea680-adc5-11ea-8703-a46b503aec16.JPG)
+
+5. Selanjutnya untuk melihat tampilan dari Latihan 2 jangan lupa untuk mengaktifkan XAMPP . Kemudian buka melalui Web browser formmhs.html atau bisa juga formmhs.php dengan menuliskan *localhost/test/formmhs.php*
+
+Berikut adalah Tampilan dari Latihan 2 yang berhasil dibuat
+
+ 
 
 
