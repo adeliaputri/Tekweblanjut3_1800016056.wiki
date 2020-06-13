@@ -1,15 +1,40 @@
 ## Welcome to the Adelia Putri wiki!
 
-### _Sekarang Kita Membahas Pemograman menggunakan HTML dan PHP dengan metode POST_
+### Yuk Simak
+ **_Gimana sih buat Pemograman menggunakan HTML dan PHP dengan metode POST?_**
 
-1. Apa Itu PHP ? 
+Sebelumnya kita kenalan dulu nih apa sih PHP 
+
+**1. PHP (Pemberi Harapan Palsu)  ?**
 
      Aitssss jangan salah mengartikan dulu yaa... PHP disini artinya bukan Pemberi Harapan Palsu yang kalian kira, hehe....
 
-PHP adalah singkatan dari "PHP: Hypertext Prepocessor", yaitu bahasa pemrograman yang digunakan secara luas untuk penanganan pembuatan dan pengembangan sebuah situs web dan bisa digunakan bersamaan dengan HTML. PHP banyak diaplikasikan untuk pembuatan program-program seperti sistem informasi  klinik, rumah sakit, akademik, keuangan, manajemen aset, manajemen bengkel dan lain-lain. Dapat dikatakan bahwa program aplikasi yang dulunya hanya dapat dikerjakan untuk desktop aplikasi, PHP sudah dapat mengerjakannya.
+**PHP** adalah singkatan dari "PHP: Hypertext Prepocessor", yaitu bahasa pemrograman yang digunakan secara luas untuk penanganan pembuatan dan pengembangan sebuah situs web dan bisa digunakan bersamaan dengan HTML. PHP diciptakan oleh Rasmus Lerdorf pertama kali tahun 1994. Pada awalnya PHP adalah singkatan dari "Personal Home Page Tools". Selanjutnya diganti menjadi FI ("Forms Interpreter"). Sejak versi 3.0, nama bahasa ini diubah menjadi "PHP: Hypertext Prepocessor" dengan singkatannya "PHP". PHP versi terbaru adalah versi ke-5.
 
-Penerapan PHP saat ini juga banyak ditemukan pada proyek-proyek pemerintah seperti e-budgetting, e-procurement, e-goverment dan e e lainnya. Website Ubaya ini juga dibuat menggunakan PHP.
+PHP banyak diaplikasikan untuk pembuatan program-program seperti sistem informasi  klinik, rumah sakit, akademik, keuangan, manajemen aset, manajemen bengkel dan lain-lain. Dapat dikatakan bahwa program aplikasi yang dulunya hanya dapat dikerjakan untuk desktop aplikasi, PHP sudah dapat mengerjakannya.Penerapan PHP saat ini juga banyak ditemukan pada proyek-proyek pemerintah seperti e-budgetting, e-procurement, e-goverment dan e e lainnya. Website Ubaya ini juga dibuat menggunakan PHP.
 
 PHP juga dapat dilihat sebagai pilihan lain dari ASP.NET/C#/VB.NET Microsoft, ColdFusion Macromedia, JSP/Java Sun Microsystems, dan CGI/Perl. Contoh aplikasi lain yang lebih kompleks berupa CMS yang dibangun menggunakan PHP adalah Wordpress, Mambo, Joomla, Postnuke, Xaraya, dan lain-lain.
 
+
+**2. Beberapa Script PHP yang mudah untuk di coba**
+
+Untuk membuat /  menulis script PHP dapat menggunakan editor teks umum, seperti Notepad , Notepad++, dll atau
+editor khusus seperti phpEdit, Dreamweaver, dll. Pada praktikum ini menggunakan editor
+Notepad++. Tuliskan kode berikut ini, dan simpan kedalam file berekstensi .php.
+
+
+    <?php  
+    //menampilkan ke browser 
+    echo "Assalamu'alaikum... " ; 
+    ?>
+
+
+### Langkah Membuat Pemograman sederhana PHP Dan HTML
+
+Hal pertama yang diperlukan adalah :
+1. Memiliki Sofware atau editor untuk menulis scriptnya. Disini saya menggunakan app Notepad++.
+2. Aplikasi XAMPP. XAMPP digunakan agar file yang berekstensi.php dapat dijalankan melalui webserver
+
+LATIHAN 1 
+1. 
 
