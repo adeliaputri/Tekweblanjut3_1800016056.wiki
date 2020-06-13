@@ -107,7 +107,8 @@ Berikut adalah Tampilan dari Latihan 2 yang berhasil dibuat
 ![LATIHAN2 OUTPUT](https://user-images.githubusercontent.com/62319506/84572673-db710080-adc5-11ea-8257-79f5c8053bd0.JPG)
 
  
-NOTE :
+**NOTE** :
+
 Dalam melakukan pemanggilan atau me-link webserver seperti pada latihan 2 yang terdiri dari beberapa file di mana terdapat file yang akan di tuju kita harus melakukannya dengan teliti, jangan sampai ada kesalahan dalam penulisan. 
 Disini kita menggunakan METODE POST Dimana artinya yaitu :  
 - Method Post : mengirimkan variabel ke server dalam bentuk environmentvariabel yang dikirim ke server (tidak muncul di url)
