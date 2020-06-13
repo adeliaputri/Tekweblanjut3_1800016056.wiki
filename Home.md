@@ -104,6 +104,10 @@ berikut script file mhs.php
 
 Berikut adalah Tampilan dari Latihan 2 yang berhasil dibuat
 
+![latihan2 input](https://user-images.githubusercontent.com/62319506/84572674-dca22d80-adc5-11ea-9eef-ccaa855e3cc3.JPG)
+
+![LATIHAN2 OUTPUT](https://user-images.githubusercontent.com/62319506/84572673-db710080-adc5-11ea-8257-79f5c8053bd0.JPG)
+
  
 
 
