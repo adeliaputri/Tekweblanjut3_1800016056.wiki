@@ -77,3 +77,5 @@ script diatas berfungsi untuk memanggil file yang dituju ketika file pertama di 
 
 G A M B A R 
 
+
+
