@@ -76,3 +76,4 @@ Selanjutnya membuat file baru dengan nama mhs.php . file ini akan di panggil ata
 script diatas berfungsi untuk memanggil file yang dituju ketika file pertama di submit. file mhs.php yang akan dibuat akan menampilkan output dari penginputan file formmhs.php yang telah dibuat sebelumnya.
 
 G A M B A R 
+
